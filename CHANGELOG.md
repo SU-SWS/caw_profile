@@ -1,5 +1,26 @@
 # Cardinal at Work Profile
 
+12.1.0
+--------------------------------------------------------------------------------
+_Release Date: 2026-12-10_
+
+- Fix inheritance issues (#193)
+- Label pull requests major, minor or patch from the info.yml version change (#1148)
+- Fix HtmlHooksTest under assertions and flaky local footer tests; stop exposing the Opportunity layout field in GraphQL (#1147)
+- Update modules & colorbox library (#1146)
+- Updated BEF module
+- Re-exported config
+- Update person importer configuration for new oauth2 client plugin (#1131)
+- D8Core-9103: Excluding paths and changing when GA fires (#1143)
+- Update composer.json (#1142)
+- Moved menu_link_weight patch (#1141)
+- Update composer to include menu link weight patch (#1140)
+- Lock menu_admin_per_menu due to update breaking the UI (#1139)
+- phpcs fixes (#1138)
+- D8CORE-9091: Allowed site managers access to editoria11y results (#1136)
+- Replace github actions tests with reusable test runner (#1135)
+- Remove page manager dependency (#1134)
+
 12.0.3
 --------------------------------------------------------------------------------
 _Release Date: 2026-11-11_

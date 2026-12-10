@@ -5,6 +5,8 @@ namespace Drupal\Tests\caw_profile\Kernel\Plugin\InstallTask;
 use Drupal\Core\Routing\RouteBuilderInterface;
 use Drupal\KernelTests\KernelTestBase;
 use Drupal\caw_profile\Plugin\InstallTask\RouteRebuilder;
+use PHPUnit\Framework\Attributes\Group;
+use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
  * Class RouteRebuilderTest.
@@ -36,6 +38,9 @@ class RouteRebuilderTest extends KernelTestBase {
     $this->container->set('router.builder', $this->createMock(RouteBuilderInterface::class));
   }
 
+  /**
+   * Test the install task runs without errors.
+   */
   public function testRouteRebuild() {
     $plugin = RouteRebuilder::create($this->container, [], '', []);
     $install_state = [];

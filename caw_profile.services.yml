@@ -1,4 +1,7 @@
 services:
+  logger.channel.caw_profile:
+    parent: logger.channel_base
+    arguments: ['caw_profile']
   plugin.manager.install_tasks:
     class: Drupal\caw_profile\InstallTaskManager
     parent: default_plugin_manager

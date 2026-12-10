@@ -5,7 +5,6 @@
  * Contains caw_profile_helper.module.
  */
 
-use Drupal\Component\Utility\Html;
 use Drupal\Core\Access\AccessResult;
 use Drupal\Core\Entity\Display\EntityViewDisplayInterface;
 use Drupal\Core\Form\FormStateInterface;
@@ -114,7 +113,7 @@ function caw_profile_helper_field_widget_form_alter(&$element, FormStateInterfac
  */
 function caw_profile_helper_field_widget_fontawesome_icon_widget_form_alter(&$element, FormStateInterface $form_state, $context) {
   $children = Element::children($element['settings']);
-  $children = array_filter($children, function($child) {
+  $children = array_filter($children, function ($child) {
     return !in_array($child, ['style', 'size']);
   });
   // Hide all the advanced options except the style and size options.
@@ -141,7 +140,7 @@ function caw_profile_helper_pathauto_pattern_alter(PathautoPatternInterface $pat
     }
   }
   if ($context['module'] == 'node' && $context['bundle'] == 'stanford_event_series') {
-    /** @var NodeInterface $node */
+    /** @var \Drupal\node\NodeInterface $node */
     $node = $context['data']['node'];
     if ($node->get('su_event_series_type')->count()) {
       $tid = $node->get('su_event_series_type')->getString();

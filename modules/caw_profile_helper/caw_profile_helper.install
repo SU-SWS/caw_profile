@@ -103,6 +103,10 @@ function _caw_profile_helper_convert_paragraph_rows(NodeInterface $node) {
       case 3:
         $layout_id = 'caw_three_column';
         break;
+
+      default:
+        // Empty rows have nothing to convert.
+        continue 2;
     }
 
     /** @var \Drupal\paragraphs\ParagraphInterface $new_row */
@@ -241,7 +245,7 @@ function caw_profile_helper_move_subtree(array $subtree, array $parents = []) {
       'pid' => end($parents),
       'weight' => $element->link->getWeight(),
       'bid' => reset($parents),
-    ];;
+    ];
     $node->save();
     caw_profile_helper_move_subtree($element->subtree, $path);
   }
@@ -383,7 +387,7 @@ function caw_profile_helper_update_9012() {
  * @param string $config_prefix
  *   Config prefix sting for a group of configs.
  */
-function _caw_profile_helper_update_fix_configs(string $config_prefix){
+function _caw_profile_helper_update_fix_configs(string $config_prefix) {
   /** @var \Drupal\Core\Config\FileStorage $config_storage */
   $config_storage = \Drupal::service('config.storage.sync');
   $config_factory = \Drupal::configFactory();

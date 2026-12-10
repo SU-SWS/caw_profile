@@ -2,7 +2,7 @@
 
 /**
  * @file
- * caw_profile.install
+ * Post update functions for the caw_profile profile.
  */
 
 /**

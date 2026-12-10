@@ -38,7 +38,7 @@ class CardColorBehavior extends ParagraphsBehaviorBase {
 
     $form['bg_color'] = [
       '#type' => 'select',
-      '#title' => t('Background Color'),
+      '#title' => $this->t('Background Color'),
       '#options' => [
         '006b81' => $this->t('Lagunita: Dark'),
         '4d4f53' => $this->t('Cool Grey'),

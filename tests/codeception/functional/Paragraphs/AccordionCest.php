@@ -28,6 +28,9 @@ class AccordionCest {
     $this->faker = Factory::create();
   }
 
+  /**
+   * Data provider of text formats to use for the accordion.
+   */
   public function accordionFormats(): array {
     return [
       ['format' => 'plain_text'],

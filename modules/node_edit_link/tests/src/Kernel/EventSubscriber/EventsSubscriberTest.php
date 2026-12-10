@@ -38,9 +38,9 @@ class EventsSubscriberTest extends KernelTestBase {
 
     $session = $this->createMock(SessionInterface::class);
     $session->method('get')
-      ->will($this->returnCallback([$this, 'sessionGet']));
+      ->willReturnCallback([$this, 'sessionGet']);
     $session->method('clear')
-      ->will($this->returnCallback([$this, 'sessionClear']));
+      ->willReturnCallback([$this, 'sessionClear']);
     $kernel = \Drupal::service('http_kernel');
 
     $request = Request::create('http://example.com/node/5/edit');

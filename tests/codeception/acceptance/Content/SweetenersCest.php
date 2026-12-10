@@ -7,6 +7,9 @@
  */
 class SweetenersCest {
 
+  /**
+   * A site manager can create a sweetener with a category and audience.
+   */
   public function testSweetenersContent(AcceptanceTester $I) {
     $I->createEntity([
       'name' => 'Foo Type',

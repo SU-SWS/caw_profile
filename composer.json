@@ -86,6 +86,7 @@
         "drupal/default_content": "^2.0@alpha",
         "drupal/diff": "^2.1",
         "drupal/domain_301_redirect": "^2.0",
+        "drupal/ds": "^3.37",
         "drupal/editoria11y": "^3.0",
         "drupal/element_class_formatter": "^2.0@beta",
         "drupal/encrypt": "^3.0",

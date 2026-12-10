@@ -6,7 +6,6 @@ use Drupal\KernelTests\KernelTestBase;
 use Drupal\node\Entity\Node;
 use Drupal\node\Entity\NodeType;
 use Drupal\user\Entity\User;
-use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\HttpFoundation\HeaderBag;
 use Symfony\Component\HttpFoundation\InputBag;
 use Symfony\Component\HttpFoundation\ParameterBag;
@@ -158,6 +157,9 @@ class NodeCsrfTokenTest extends KernelTestBase {
     $this->assertNull($service->sendEmail($this->node, $this->token, 'foo@bar.baz'));
   }
 
+  /**
+   * Mock callback for the request stack's current request.
+   */
   public function getCurrentRequest() {
     $session = $this->createMock(SessionInterface::class);
 

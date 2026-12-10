@@ -36,6 +36,9 @@ class EventsCest {
     }
   }
 
+  /**
+   * Events can be filtered in a list by the CAW event category.
+   */
   #[CodeceptionAttribute\Group('caw-category')]
   public function testCawCategories(AcceptanceTester $I) {
     $event = $I->createEntity([

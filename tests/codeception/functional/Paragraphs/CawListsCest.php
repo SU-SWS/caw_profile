@@ -13,12 +13,23 @@ use Codeception\Example;
  */
 class CawListsCest {
 
+  /**
+   * Faker service.
+   *
+   * @var \Faker\Generator
+   */
   protected $faker;
 
+  /**
+   * Test constructor.
+   */
   public function __construct() {
     $this->faker = Factory::create();
   }
 
+  /**
+   * Data provider of text formats and whether the lists paragraph allows them.
+   */
   public function formats(): array {
     return [
       ['format' => 'plain_text', 'access' => FALSE],
@@ -68,9 +79,10 @@ class CawListsCest {
   }
 
   /**
-   * @param \FunctionalTester $I
+   * Event series list filtered by competency and format.
    *
-   * @return void
+   * @param \FunctionalTester $I
+   *   Tester.
    */
   public function testCawEventSeries(FunctionalTester $I) {
     $comp1 = $I->createEntity([

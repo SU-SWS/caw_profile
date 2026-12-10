@@ -4,7 +4,6 @@ namespace Drupal\Tests\caw_profile_helper\Unit\Plugin\migrate\process;
 
 use Drupal\caw_profile_helper\Plugin\migrate\process\CawBenefitsProcess;
 use Drupal\migrate\MigrateExecutableInterface;
-use Drupal\migrate\MigrateSkipProcessException;
 use Drupal\migrate\Row;
 use Drupal\Tests\UnitTestCase;
 

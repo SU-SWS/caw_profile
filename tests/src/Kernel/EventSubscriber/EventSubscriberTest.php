@@ -22,10 +22,7 @@ use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
- * Class EventSubscriberTest.
- *
- * @group caw_profile
- * @coversDefaultClass \Drupal\caw_profile\EventSubscriber\CawProfileEventSubscriber
+ * Tests the Stanford profile event subscriber.
  */
 #[Group('stanford_profile')]
 #[RunTestsInSeparateProcesses]

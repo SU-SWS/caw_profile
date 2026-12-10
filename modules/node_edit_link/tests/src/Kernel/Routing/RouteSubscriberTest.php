@@ -5,7 +5,7 @@ namespace Drupal\Tests\node_edit_link\Kernel\Routing;
 use Drupal\KernelTests\KernelTestBase;
 
 /**
- * @coversDefaultClass \Drupal\node_edit_link\Routing\RouteSubscriber;
+ * @coversDefaultClass \Drupal\node_edit_link\Routing\RouteSubscriber
  */
 class RouteSubscriberTest extends KernelTestBase {
 

@@ -29,6 +29,8 @@ class CawProfileHelperCommands extends DrushCommands {
    *   Field name.
    * @param string $label
    *   Field Label.
+   * @param array $options
+   *   Command options.
    *
    * @command caw:new-benefit-field
    */

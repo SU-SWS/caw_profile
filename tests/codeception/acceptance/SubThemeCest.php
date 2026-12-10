@@ -7,6 +7,7 @@ use Faker\Factory;
 /**
  * Tests for enabling stanford_basic subthemes.
  */
+// phpcs:ignore DrupalPractice.General.ClassName.ClassPrefix
 abstract class SubThemeCest {
 
   /**

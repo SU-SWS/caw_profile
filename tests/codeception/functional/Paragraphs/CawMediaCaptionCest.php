@@ -13,12 +13,23 @@ use Codeception\Example;
  */
 class CawMediaCaptionCest {
 
+  /**
+   * Faker service.
+   *
+   * @var \Faker\Generator
+   */
   protected $faker;
 
+  /**
+   * Test constructor.
+   */
   public function __construct() {
     $this->faker = Factory::create();
   }
 
+  /**
+   * Data provider of text formats and whether the caption allows them.
+   */
   public function formats(): array {
     return [
       ['format' => 'plain_text', 'access' => FALSE],

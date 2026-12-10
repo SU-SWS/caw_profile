@@ -3,7 +3,7 @@
 use Faker\Factory;
 
 /**
- * Test the FAQ component
+ * Test the FAQ component.
  *
  * @group paragraphs
  * @group faq
@@ -11,13 +11,14 @@ use Faker\Factory;
 class FAQCest {
 
   /**
+   * Faker service.
+   *
    * @var \Faker\Generator
-   *   Faker generator.
    */
   protected $faker;
 
   /**
-   * Test Constructor
+   * Test Constructor.
    */
   public function __construct() {
     $this->faker = Factory::create();
@@ -76,7 +77,6 @@ class FAQCest {
     $I->canSee('Collapse All', 'button');
     $I->canSeeElement('button[aria-expanded=true]');
   }
-
 
   /**
    * FAQ lists should display with a button.

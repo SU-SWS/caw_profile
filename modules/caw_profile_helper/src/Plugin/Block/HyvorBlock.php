@@ -51,11 +51,11 @@ class HyvorBlock extends BlockBase implements ContainerFactoryPluginInterface {
    * @param \Drupal\Core\Session\AccountInterface $currentUser
    *   Current active user.
    * @param \Drupal\Core\Entity\EntityTypeManagerInterface $entityTypeManager
-   *   Entity type manager service
+   *   Entity type manager service.
    * @param \Drupal\Core\Routing\RouteMatchInterface $routeMatch
    *   Route match service.
    */
-  public function __construct(array $configuration, $plugin_id, $plugin_definition, protected AccountInterface $currentUser, protected EntityTypeManagerInterface $entityTypeManager, protected RouteMatchInterface $routeMatch) {
+  final public function __construct(array $configuration, $plugin_id, $plugin_definition, protected AccountInterface $currentUser, protected EntityTypeManagerInterface $entityTypeManager, protected RouteMatchInterface $routeMatch) {
     parent::__construct($configuration, $plugin_id, $plugin_definition);
   }
 
@@ -137,6 +137,7 @@ class HyvorBlock extends BlockBase implements ContainerFactoryPluginInterface {
    *   Current path the user is on.
    *
    * @return \Drupal\Core\GeneratedUrl|string
+   *   The login url with a destination back to the current path.
    */
   protected static function getLoginUrl($current_url) {
     $url = Url::fromRoute('user.login', [], [

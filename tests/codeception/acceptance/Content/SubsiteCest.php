@@ -12,6 +12,8 @@ class SubsiteCest {
 
   /**
    * Faker service.
+   *
+   * @var \Faker\Generator
    */
   protected $faker;
 
@@ -43,15 +45,14 @@ class SubsiteCest {
     ];
     $subsite->save();
 
-    $first_subsite_page = $this->faker->words(3, true);
-    $second_subsite_page = $this->faker->words(3, true);
-    $first_child_page = $this->faker->words(3, true);
+    $first_subsite_page = $this->faker->words(3, TRUE);
+    $second_subsite_page = $this->faker->words(3, TRUE);
+    $first_child_page = $this->faker->words(3, TRUE);
 
     $I->logInWithRole('site_manager');
     $I->amOnPage($subsite->toUrl()->toString());
     $I->canSee($subsite->label(), 'h1');
     $I->canSee($subsite->label(), '.su-lockup');
-
 
     $I->amOnPage('/node/add/stanford_page');
     $I->fillField('Title', $first_subsite_page);

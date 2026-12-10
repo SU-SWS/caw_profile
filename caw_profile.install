@@ -2,7 +2,7 @@
 
 /**
  * @file
- * stanford_profile.install
+ * Install, update and uninstall functions for the caw_profile profile.
  */
 
 /**

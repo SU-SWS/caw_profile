@@ -4,13 +4,12 @@ namespace Drupal\Tests\caw_profile\Unit\Plugin\HelpSection;
 
 use Drupal\Core\DependencyInjection\ContainerBuilder;
 use Drupal\Core\Utility\LinkGeneratorInterface;
-use Drupal\caw_profile\Plugin\HelpSection\ProfileConnectSection;
 use Drupal\caw_profile\Plugin\HelpSection\ProfileHelpSection;
 use Drupal\Tests\UnitTestCase;
 use PHPUnit\Framework\Attributes\Group;
 
 /**
- * Class ProfileConnectSectionTest
+ * Class ProfileConnectSectionTest.
  *
  * @group caw_profile
  * @coversDefaultClass \Drupal\caw_profile\Plugin\HelpSection\ProfileHelpSection

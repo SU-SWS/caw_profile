@@ -10,9 +10,7 @@ use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
- * Class UsersTest.
- *
- * @coversDefaultClass \Drupal\caw_profile\Plugin\InstallTask\Users
+ * Tests the users install task.
  */
 #[Group('stanford_profile')]
 #[RunTestsInSeparateProcesses]

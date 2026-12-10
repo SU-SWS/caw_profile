@@ -9,9 +9,7 @@ use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
- * Class RouteRebuilderTest.
- *
- * @coversDefaultClass \Drupal\caw_profile\Plugin\InstallTask\RouteRebuilder
+ * Tests the route rebuilder install task.
  */
 #[Group('stanford_profile')]
 #[RunTestsInSeparateProcesses]

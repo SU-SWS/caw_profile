@@ -6,12 +6,11 @@ use Drupal\KernelTests\KernelTestBase;
 use Drupal\layout_builder\Entity\LayoutBuilderEntityViewDisplay;
 use Drupal\node\Entity\NodeType;
 use Drupal\caw_profile\StanfordProfilePermissions;
+use PHPUnit\Framework\Attributes\Group;
+use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
- * Class StanfordProfilePermissionsTest.
- *
- * @group caw_profile
- * @coversDefaultClass \Drupal\caw_profile\StanfordProfilePermissions
+ * Tests the layout library permissions callback.
  */
 #[Group('stanford_profile')]
 #[RunTestsInSeparateProcesses]

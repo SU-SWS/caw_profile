@@ -6,8 +6,9 @@
  */
 
 use Drupal\Component\Utility\Html;
+use Drupal\Core\Extension\ThemeSettingsProvider;
+use Drupal\Core\Url;
 use Drupal\caw_profile_helper\BookManager;
-use Drupal\paragraphs\ParagraphInterface;
 
 /**
  * Implements hook_theme_suggestions_HOOK_alter().
@@ -82,7 +83,7 @@ function caw_theme_preprocess_book_tree(&$variables) {
     $item = $menu_item[0];
   }
 
-  if (theme_get_setting('nav_dropdown_enabled', 'stanford_basic')) {
+  if (\Drupal::service(ThemeSettingsProvider::class)->getSetting('nav_dropdown_enabled', 'stanford_basic')) {
     $variables['attributes']['class'][] = 'su-multi-menu--dropdowns';
   }
 }
@@ -121,13 +122,13 @@ function _caw_theme_menu_process_submenu(&$submenu, $current_path) {
  * Determine if a menu path corresponds to the current home page.
  *
  * @param string $path
- *   The path given for a menu entry
+ *   The path given for a menu entry.
  *
  * @return bool
  *   TRUE if the path corresponds to the current home page.
  */
 function _caw_theme_path_is_home(string $path): bool {
-  // account for weird paths in input
+  // Account for weird paths in input.
   $normal_path = strtolower(trim($path));
 
   $front_path = &drupal_static(__FUNCTION__);
@@ -245,7 +246,7 @@ function caw_theme_preprocess_paragraph__stanford_lists(&$variables) {
   $classes = [];
   if ($value = $paragraph->get('su_list_view')->get(0)) {
     // Reduce the data to just a flat array of strings.
-    $classes = array_filter($value->getValue(), function($value) {
+    $classes = array_filter($value->getValue(), function ($value) {
       return $value && is_string($value);
     });
   }

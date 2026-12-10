@@ -38,6 +38,8 @@ class RouteSubscriber extends RouteSubscriberBase {
    *   Current user account.
    *
    * @return \Drupal\Core\Access\AccessResult|\Drupal\Core\Access\AccessResultAllowed|\Drupal\Core\Access\AccessResultNeutral
+   *   Allowed if the node is a basic page and the user can administer book
+   *   outlines.
    */
   public static function bookOutlineAccess(NodeInterface $node, AccountInterface $account) {
     return AccessResult::allowedIf($node->bundle() == 'stanford_page' && $account->hasPermission('administer book outlines'));

@@ -13,15 +13,14 @@ use Drupal\Tests\UnitTestCase;
 use PHPUnit\Framework\Attributes\Group;
 
 /**
- * Class ConfigOverridesTest
- *
- * @group caw_profile
- * @coversDefaultClass \Drupal\caw_profile\Config\ConfigOverrides
+ * Tests the Stanford profile config overrides service.
  */
 #[Group('stanford_profile')]
 class ConfigOverridesTest extends UnitTestCase {
 
   /**
+   * Config overrides service being tested.
+   *
    * @var \Drupal\caw_profile\Config\ConfigOverrides
    */
   protected $overrideService;

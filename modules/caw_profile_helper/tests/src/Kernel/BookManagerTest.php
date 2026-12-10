@@ -6,7 +6,6 @@ use Drupal\caw_profile_helper\BookManager;
 use Drupal\Core\Routing\RouteMatchInterface;
 use Drupal\Core\Session\AnonymousUserSession;
 use Drupal\node\Entity\Node;
-use Symfony\Component\HttpFoundation\Request;
 
 /**
  * Class BookManagerTest.

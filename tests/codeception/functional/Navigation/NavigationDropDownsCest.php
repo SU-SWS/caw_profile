@@ -7,6 +7,7 @@ use Faker\Factory;
  * Test for the lockup settings.
  */
 #[CodeceptionAttribute\Group('navigation')]
+// phpcs:ignore DrupalPractice.General.ClassName.ClassPrefix
 abstract class NavigationDropDownsCest {
 
   /**

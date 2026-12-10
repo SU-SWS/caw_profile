@@ -19,8 +19,8 @@ class CawBenefitsHooks {
   public function cawBenefitsViewsPreBuild(ViewExecutable $view) {
     if ($view->id() == 'caw_benefits' && $view->current_display == 'filtering_list') {
       if (empty($view->args[0])) {
-        // Use the current year if argument is not provided, but use next year if
-        // it's currently October, November or December.
+        // Use the current year if argument is not provided, but use next year
+        // if it's currently October, November or December.
         $year = date('m') >= 10 ? (int) date('Y') + 1 : (int) date('Y');
         $view->args = ["$year-01-01"];
       }

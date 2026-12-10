@@ -214,7 +214,7 @@ class WYSIWYGCest {
     $I->waitForAjaxToFinish();
     $I->cantSee($media->label());
 
-    $I->selectOption('.views-exposed-form [name="category"]', '-'. $child_term->label());
+    $I->selectOption('.views-exposed-form [name="category"]', '-' . $child_term->label());
     $I->click('Apply filters');
     $I->waitForAjaxToFinish();
     $I->canSee($media->label());

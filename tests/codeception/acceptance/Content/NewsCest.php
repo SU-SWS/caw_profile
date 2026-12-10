@@ -533,6 +533,9 @@ class NewsCest {
     $I->canSee($child->label(), 'h1');
   }
 
+  /**
+   * Test news with an unpublished topic term keeps it selected on edit.
+   */
   #[CodeceptionAttribute\Group('unpublished-terms')]
   public function testUnpublishedTerms(AcceptanceTester $I) {
     $term = $I->createEntity([

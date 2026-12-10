@@ -7,6 +7,7 @@ use Drupal\config_pages\Entity\ConfigPages;
 /**
  * Test policy content type.
  */
+// phpcs:ignore DrupalPractice.General.ClassName.ClassPrefix
 abstract class PolicyCest {
 
   /**

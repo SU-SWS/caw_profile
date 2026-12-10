@@ -19,7 +19,7 @@ class CawBenefitsProcess extends ProcessPluginBase {
   public function transform($value, MigrateExecutableInterface $migrate_executable, Row $row, $destination_property) {
     if (empty($value)) {
       $this->stopPipeline();
-      return null;
+      return NULL;
     }
     $replacements = [
       "/\n[ \t]+/" => "\n",

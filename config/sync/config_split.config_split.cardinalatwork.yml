@@ -12,6 +12,7 @@ storage: collection
 folder: ''
 module:
   custom_markup_block: 0
+  ds: 0
   node_edit_link: 0
   stanford_syndication: 0
   views_autocomplete_filters: 0

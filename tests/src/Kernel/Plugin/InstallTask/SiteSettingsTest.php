@@ -19,9 +19,7 @@ use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
- * Class SiteSettingsTest.
- *
- * @coversDefaultClass \Drupal\caw_profile\Plugin\InstallTask\SiteSettings
+ * Tests the site settings install task.
  */
 #[Group('stanford_profile')]
 #[RunTestsInSeparateProcesses]

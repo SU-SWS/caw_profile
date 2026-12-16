@@ -131,14 +131,17 @@ function _caw_theme_path_is_home(string $path): bool {
   // Account for weird paths in input.
   $normal_path = strtolower(trim($path));
 
-  $front_path = &drupal_static(__FUNCTION__);
-
-  if (is_null($front_path)) {
+  $cache = \Drupal::cache('memory');
+  if ($cached = $cache->get(__FUNCTION__)) {
+    $front_path = $cached->data;
+  }
+  else {
     $config = \Drupal::config('system.site');
     $front_uri = $config->get('page.front');
     $front_alias = \Drupal::service('path_alias.manager')
       ->getAliasByPath($front_uri);
     $front_path = [$front_uri, $front_alias];
+    $cache->set(__FUNCTION__, $front_path);
   }
 
   [$front_uri, $front_alias] = $front_path;

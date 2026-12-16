@@ -36,13 +36,22 @@ class BookManager extends StanfordFieldsBookManager {
    * @throws \Drupal\Component\Plugin\Exception\PluginNotFoundException
    */
   public static function getSubsiteNode($return_current_page = FALSE) {
-    $node = &drupal_static(__FUNCTION__);
-    if ($node == NULL) {
+    $cache = \Drupal::cache('memory');
+    $cid = __METHOD__;
+    if ($cached = $cache->get($cid)) {
+      $node = $cached->data;
+    }
+    else {
       try {
         $node = \Drupal::routeMatch()->getParameter('node');
       }
       catch (\Throwable $e) {
         $node = FALSE;
+      }
+      // Only cache a found node, since this can be called before the route
+      // is resolved.
+      if ($node) {
+        $cache->set($cid, $node);
       }
     }
 

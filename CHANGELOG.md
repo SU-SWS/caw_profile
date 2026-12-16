@@ -493,6 +493,16 @@ _Release Date: 2022-08-11_
 
 - Fixed events importer title property.
 
+13.2.1
+-------------------------------------------------------------------------------
+_Release Date: 2026-12-14_
+- Use a static menu_link patch on sws-devguide instead of the merge request diff
+
+13.2.0
+-------------------------------------------------------------------------------
+_Release Date: 2026-12-14_
+- Drupal 11.5 upgrade (#1150)
+
 13.1.0
 -------------------------------------------------------------------------------
 _Release Date: 2026-12-10_

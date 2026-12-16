@@ -1,5 +1,14 @@
 # Cardinal at Work Profile
 
+12.2.0
+--------------------------------------------------------------------------------
+_Release Date: 2026-12-16_
+
+- Replace deprecated drupal_static() calls with the memory cache
+- Merge stanford_profile 13.2.1 (#195)
+- Use a static menu_link patch on sws-devguide instead of the merge request diff
+- Drupal 11.5 upgrade (#1150)
+
 12.1.0
 --------------------------------------------------------------------------------
 _Release Date: 2026-12-10_
